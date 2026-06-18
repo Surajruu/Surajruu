@@ -1,4 +1,6 @@
-<h1 align="center">Hi 👋, I'm Suraj R</h1>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Surajruu/Surajruu/main/banner.png" width="100%" alt="Suraj R Banner"/>
+</p><h1 align="center">Hi 👋, I'm Suraj R</h1>
 
 <h3 align="center">
 Data Science Enthusiast | Python Developer | AI & Analytics Enthusiast
